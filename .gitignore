@@ -1,0 +1,14 @@
+# Environment variables
+.env
+.env.local
+
+# Cloudflare Workers (배포 시 별도 관리)
+workers/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
